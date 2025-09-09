@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название игры</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Hero секция -->
+    <section class="hero">
+        <h1>Название игры</h1>
+        <p>Браузерный шутер нового поколения. Бесплатно. Мгновенно. Без установки.</p>
+        <div class="hero-buttons">
+            <a href="#register" class="btn">Играть сейчас</a>
+            <a href="#register" class="btn btn-outline">Скачать клиент</a>
+        </div>
+    </section>
+
+    <!-- Трейлер -->
+    <section class="trailer" id="trailer">
+        <div class="container">
+            <h2>СМОТРИ ТРЕЙЛЕР</h2>
+            <div class="video-wrapper">
+                <!-- Замени на свой YouTube ID -->
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Трейлер игры" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Скриншоты -->
+    <section class="screenshots" id="screenshots">
+        <div class="container">
+            <h2>ГЕЙМПЛЕЙ</h2>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="screenshot-card">
+                            <img src="https://via.placeholder.com/300x200/0f0f1a/00f0ff?text=SCREEN+1" alt="Скриншот 1">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="screenshot-card">
+                            <img src="https://via.placeholder.com/300x200/0f0f1a/ff2a6d?text=SCREEN+2" alt="Скриншот 2">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="screenshot-card">
+                            <img src="https://via.placeholder.com/300x200/0f0f1a/05d9e8?text=SCREEN+3" alt="Скриншот 3">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="screenshot-card">
+                            <img src="https://via.placeholder.com/300x200/0f0f1a/00f0ff?text=SCREEN+4" alt="Скриншот 4">
+                        </div>
+                    </div>
+                </div>
+                <!-- Пагинация -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Описание игры -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>ОБ ИГРЕ</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>НАЗВАНИЕ ИГРЫ — это динамичный браузерный шутер, созданный для настоящих ценителей киберпанка и скоростных перестрелок. Войди в мир неоновых огней, высоких технологий и беспощадной конкуренции.</p>
+                    <p>Играй с друзьями, участвуй в турнирах, прокачивай персонажа и становись легендой арены!</p>
+                    <ul class="features-list">
+                        <li>Мгновенный запуск без установки</li>
+                        <li>Кроссплатформенная игра (ПК, Mac, Linux)</li>
+                        <li>Регулярные обновления и ивенты</li>
+                        <li>Система кланов и рейтинговых боёв</li>
+                        <li>Уникальные скины и оружие</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/500x400/0a0a12/00f0ff?text=GAMEPLAY+ART" alt="Арт игры" style="border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.5);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма регистрации -->
+    <section class="cta" id="register">
+        <div class="container">
+            <h2>НАЧНИ ИГРАТЬ СЕЙЧАС</h2>
+            <p>Зарегистрируйся за 30 секунд и получи бонус — уникальный скин "Неоновый Призрак"!</p>
+            <div class="form-container">
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="username">Имя пользователя</label>
+                        <input type="text" id="username" name="username" required placeholder="Выбери никнейм">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Ваш email">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" name="password" required placeholder="Минимум 6 символов">
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Зарегистрироваться</button>
+                </form>
+                <p style="margin-top: 20px; font-size: 14px;">Уже есть аккаунт? <a href="#" style="color: var(--accent);">Войти</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <p>© 2025 NEON STRIKE. Все права защищены. <a href="#">Политика конфиденциальности</a> | <a href="#">Пользовательское соглашение</a></p>
+        <p>Разработано с ❤️ для геймеров</p>
+    </footer>
+
+    <!-- Подключаем Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        new Swiper('.swiper', {
+            loop: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            slidesPerView: 1,
+            spaceBetween: 20,
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 3,
+                    spaceBetween: 30,
+                },
+            }
+        });
+    </script>
+
+</body>
+</html>
